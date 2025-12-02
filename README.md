@@ -54,4 +54,4 @@ HeroUI Native is a comprehensive UI library built for React Native that provides
 - Customizable theming
 - Modern styling with NativeWind/Tailwind CSS
 
-Learn more about HeroUI Native at: https://github.com/heroui-inc/heroui-native
+Learn more about HeroUI Native at: https://github.com/heroui-inc/heroui-native# heroui-native-example
